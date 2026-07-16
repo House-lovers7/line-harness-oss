@@ -176,3 +176,17 @@ Issue / PR 歓迎。OSS リポへの PR は `Shudesu/line-harness-oss` (この�
 ---
 
 > **LINE Harness** by [@Shudesu](https://github.com/Shudesu) — AI ネイティブ時代の OSS LINE CRM
+
+<!-- BEGIN GENERATED ENGINEERING HANDBOOK -->
+## Engineering handbook
+
+- [Start here](./docs/engineering/README.md)
+- [Architecture / system diagram](./docs/engineering/02_architecture.md)
+- [API](./docs/engineering/04_api.md) / [Data model](./docs/engineering/05_data_model.md) / [Screens](./docs/engineering/06_screen_design.md)
+- Detected check: `npm run dev  # wrangler dev`, `npm run start  # next start`, `npm run build  # pnpm -r build`, `npm run typecheck  # tsc --noEmit`
+- Snapshot: API 7 / entity 71 / screen 50 / test files 100
+- Data sources: `packages/db/schema.sql`, `packages/db/bootstrap.sql`, `packages/db/migrations/035_rich_menu_groups.sql`, `packages/db/migrations/019_pool_accounts.sql`, `packages/db/migrations/001_round2.sql`, `packages/db/migrations/024_form_opens.sql`, `packages/db/migrations/013_broadcast_insights.sql`, `packages/db/migrations/007_forms.sql`, `packages/db/migrations/029_account_management_v2.sql`, `packages/db/migrations/046_affiliate_links.sql`
+- Handoff gaps: 1 P0/P1 items — [details](./docs/engineering/00_one_pager.md#引継ぎ時の未解決ギャップ)
+
+> Generated from the current checkout. Existing ADR/schema/runbook remains authoritative; production state is not asserted.
+<!-- END GENERATED ENGINEERING HANDBOOK -->
